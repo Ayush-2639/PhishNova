@@ -29,4 +29,5 @@
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/phishnova.git
+
+git clone https://github.com/Ayush-2639/phishnova.git
